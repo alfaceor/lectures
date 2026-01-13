@@ -1,0 +1,254 @@
+# Introduction
+
+Are you a magician? Or perhaps a clarivident? or at least would you like to forecast outcoming events? If you are answer is yes to any of those questions, then you would love physics.
+
+If you are God, please give us some feedback to improve our predictions hability.
+
+heads or tails, no half head or half tail right?
+
+# Mechanics
+
+- Resources how to rationalize them and establish value. We define measurements
+
+- Defend yourself in war (projectiles) Newtow's laws
+
+- Predict weather to get food! Astronomy and navigation.
+
+- Conservation laws, linear and angular momentum.
+
+- To live water you should drink, fluids
+
+## Archimedes
+
+## Aristoteles 
+
+## Galileo
+
+## Newton
+
+## Bernouilli
+
+
+
+
+
+## Orders of magnitude
+
+# Electromagnetism
+
+## Coulomb
+
+## Gauss
+
+## Faraday
+
+## Maxwell
+
+
+# Thermodynamics
+
+
+
+# Classical Examples
+
+### 1. Classical Mechanics (The "Motion" Library)
+
+* **The Atwood Machine:** Two masses connected by a string over a pulley. It’s the ultimate test for Newton’s Second Law and tension.
+* **The Incline with Friction:** A block sliding down a ramp. This teaches you how to decompose vectors into components (parallel and perpendicular to the surface).
+* **The Simple Pendulum:** Understanding small-angle approximations and the restoration force.
+* **The Kepler Problem:** Two bodies (like the Earth and Sun) orbiting each other. This is the foundation of celestial mechanics and central forces.
+* **The Rolling Hoop/Cylinder:** A rigid body rolling down a hill without slipping. This forces you to combine translational and rotational kinetic energy.
+
+---
+
+### 2. Electromagnetism (The "Field" Library)
+
+* **The Infinite Wire/Sheet:** Using Gauss’s Law or Ampere’s Law to find fields where symmetry is your best friend.
+* **The Electric Dipole:** Two opposite charges separated by a small distance. This is how we understand how molecules interact with light.
+* **The Cyclotron Motion:** A charged particle moving in a uniform magnetic field, tracing a circular path.
+* **The Faraday Disk:** A metal disk spinning in a magnetic field, showing how motion can generate a current (motional EMF).
+
+---
+
+### 3. Thermodynamics (The "Energy" Library)
+
+* **The Carnot Cycle:** The theoretical "perfect" engine. It defines the absolute limit of efficiency for any machine.
+* **The Ideal Gas in a Piston:** Understanding how pressure (), volume (), and temperature () interact when you compress or expand a gas.
+* **The Joule-Thomson Expansion:** A gas flowing through a valve or porous plug. This explains how we liquefy gases and how refrigerators work.
+* **The Heat Conduction in a Rod:** How heat flows from a hot end to a cold end over time.
+
+---
+
+### 4. Waves and Optics (The "Information" Library)
+
+* **The Double-Slit Experiment:** The classic proof of wave interference.
+* **The Driven String:** A string tied at both ends being shaken. This teaches you about standing waves and harmonics (the physics of music).
+* **The Thin Lens Equation:** Predicting where an image will form when light passes through a magnifying glass.
+
+---
+
+### The Researcher's Secret: "Toy Models"
+
+As a researcher, you will rarely solve a perfectly clean problem. Instead, you will take a "messy" real-world problem and strip it down until it looks like one of these examples.
+
+* *Is a protein folding in a cell?* You might model it as a chain of masses and springs (**Mechanics**).
+* *Is a galaxy forming?* You might model the gas as a fluid under gravity (**Thermodynamics + Mechanics**).
+
+
+# Classical Basic Experiments
+
+To master classical physics, you must see the laws of Newton, Maxwell, and Boltzmann move from the chalkboard to the real world. In our labs at MIT, we focus on experiments that aren't just about "getting the right number," but about understanding **limiting cases**, **symmetry**, and **experimental error**.
+
+Here is the essential list of classical experiments that every aspiring researcher should perform.
+
+---
+
+## 1. Classical Mechanics (The "Purity of Motion")
+
+### I. Galileo's Inclined Plane
+
+**The Goal:** To prove that gravity accelerates all objects at the same rate regardless of mass.
+**Why it matters:** This was the birth of experimental physics. By "diluting" gravity on a ramp, you can measure the position vs. time and derive the  relationship.
+
+* **Key Insight:** Identifying that "rest" and "constant velocity" are fundamentally similar (Inertia).
+
+### II. The Ballistic Pendulum
+
+**The Goal:** To calculate the velocity of a projectile using only the laws of conservation.
+**Why it matters:** This experiment forces you to distinguish between **Conservation of Momentum** (during the collision) and **Conservation of Energy** (during the swing).
+
+* **Key Insight:** In many real-world systems, energy is "lost" to heat, but momentum is always conserved.
+
+### III. The Physical Pendulum & Resonance
+
+**The Goal:** To study how the distribution of mass affects the period of oscillation.
+**Why it matters:** Unlike a simple string pendulum, a "physical" pendulum (like a swinging rod) requires you to use the **Parallel Axis Theorem** and calculate the **Moment of Inertia** ().
+
+* **Key Insight:** Everything has a "natural frequency." If you drive a system at that frequency, the amplitude explodes (Resonance).
+
+---
+
+## 2. Electromagnetism (The "Force of Fields")
+
+### I. Oersted’s Compass Deflection
+
+**The Goal:** To see that an electric current creates a magnetic field.
+**Why it matters:** This was the first proof that electricity and magnetism are not separate forces. Placing a compass near a wire and watching it jump when you flip a switch is a rite of passage.
+
+* **Key Insight:** Fields are invisible "vectors" that permeate space.
+
+### II. Faraday’s Law (The Falling Magnet)
+
+**The Goal:** To induce a current in a coil using a changing magnetic field.
+**Why it matters:** By dropping a magnet through a copper tube, you witness **Lenz’s Law**: the induced current creates its own magnetic field that fights the falling magnet, causing it to "float" slowly downward.
+
+* **Key Insight:** Nature abhors a change in flux. This is how 99% of the world's electricity is generated.
+
+---
+
+## 3. Thermodynamics & Waves (The "Collective Behavior")
+
+### I. The Speed of Sound (Resonance Tube)
+
+**The Goal:** To measure the speed of sound using a tuning fork and a column of water.
+**Why it matters:** You find the exact points where the sound wave "fits" perfectly in the tube (nodes and antinodes).
+
+* **Key Insight:** Waves are spatial and temporal patterns. If you know the frequency and the length of the tube, you know the speed of the wave.
+
+### II. Specific Heat of Solids (Calorimetry)
+
+**The Goal:** To determine how much "thermal energy" different materials can store.
+**Why it matters:** Dropping a hot metal into cold water and measuring the equilibrium temperature.
+
+* **Key Insight:** Different atoms store energy differently. This is the foundation for understanding the **Statistical Mechanics** of matter.
+
+---
+
+### The Researcher’s Tip: The "What-If" Game
+
+When you do these experiments, don't stop when the lab manual says so. Ask:
+
+* "What if I double the mass?"
+* "What if I change the angle by 1 degree?"
+* "What if I assume there is no friction?"
+
+This curiosity is what separates a technician from a **physicist**.
+
+[The Physics of the Ballistic Pendulum](https://www.youtube.com/watch?v=WI0pGk0MMhg)
+
+This video demonstrates the core principles of impulse and momentum through the classic ballistic pendulum setup, a fundamental experiment for understanding conservation laws in classical mechanics.
+
+
+# Classical Advanced Experiments
+
+In the world of physics, "understanding" is not something that happens in your head while reading a book—it happens at your fingertips when you are staring at a piece of equipment. At MIT, we believe that you don't truly know a law until you've seen nature obey it (or seemingly defy it) in a laboratory.
+
+Here are the "Canonical Experiments." If you can perform these and explain the results, you have a solid grasp of the physical world.
+
+---
+
+## 1. Mechanics: The Cavendish Experiment
+
+**The Goal:** To measure the Gravitational Constant ().
+**Why it matters:** Gravity is incredibly weak. This experiment involves a tiny torsion balance measuring the attraction between lead balls. It is a masterclass in **precision** and dealing with environmental noise—skills every researcher needs.
+
+* **Key Lesson:** You are measuring the "pulse" of the universe's weakest fundamental force.
+
+---
+
+## 2. Electromagnetism: The Millikan Oil Drop Experiment
+
+**The Goal:** To measure the fundamental charge of an electron ().
+**Why it matters:** By balancing the downward force of gravity with the upward force of an electric field on tiny droplets of oil, you discover that charge isn't a continuous fluid—it comes in discrete "packets."
+
+* **Key Lesson:** **Quantization.** You learn that the universe has a "minimum" unit of electricity.
+
+---
+
+## 3. Thermodynamics: The Mechanical Equivalent of Heat (Joule’s Experiment)
+
+**The Goal:** To prove that work and heat are two sides of the same coin.
+**Why it matters:** Using a falling weight to spin a paddle in water and measuring the temperature rise. It sounds simple, but it bridged the gap between Newtonian mechanics and Thermodynamics.
+
+* **Key Lesson:** The **First Law of Thermodynamics** (Conservation of Energy).
+
+---
+
+## 4. Optics: The Michelson-Morley Experiment
+
+**The Goal:** To detect the "Luminiferous Aether" (the medium light was thought to travel through).
+**Why it matters:** This is the most famous "failed" experiment in history. They found nothing. That "nothing" proved that the speed of light is constant regardless of your motion, which led directly to **Einstein’s Special Relativity**.
+
+* **Key Lesson:** A null result can be more important than a positive one.
+
+---
+
+## 5. Quantum Foundations: The Photoelectric Effect
+
+**The Goal:** To see light behaving as a particle (photons).
+**Why it matters:** By shining light on metal and measuring the electrons knocked off, you find that the *color* (frequency) of light matters more than the *brightness* (intensity).
+
+* **Key Lesson:** Light has a dual nature. This experiment won Einstein his Nobel Prize.
+
+---
+
+## 6. Atomic Physics: The Franck-Hertz Experiment
+
+**The Goal:** To prove that atoms have discrete energy levels.
+**Why it matters:** You accelerate electrons through a gas and watch the current drop at very specific voltages. This confirms that electrons in an atom can only exist in specific "states."
+
+* **Key Lesson:** The internal structure of the atom is **quantized**.
+
+---
+
+### How to approach these as a Researcher:
+
+When you perform these, don't just look for the "right" answer. Look for the **error bars**.
+
+* Where is the friction in your apparatus?
+* How does the temperature of the room affect your measurement?
+* If your result is 5% off from the textbook, **why?**
+
+The difference between a student and a world-class researcher is that the student ignores the error, while the researcher investigates it.
+
+**Which of these experiments fascinates you the most? I can explain the mathematics behind it or tell you how to simulate it on a computer.**

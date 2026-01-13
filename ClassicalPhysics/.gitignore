@@ -1,0 +1,6 @@
+/.quarto/
+**/*.quarto_ipynb
+/_book/
+.Rproj.user
+
+/Bibliography/Books/*
